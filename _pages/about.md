@@ -81,9 +81,12 @@ My research focuses on **AI-driven data analytics and intelligent modeling** for
 
 # 📖 Educations
 
-- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong. Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
-- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden. Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
-- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China. Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
+- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong.
+- Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
+- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden.
+-  Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
+- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China.
+-  Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
 - *2014.09 – 2018.06*: B.Eng., Mechanical Engineering, Shandong University, China.
 
 # 💼 Working Experience
