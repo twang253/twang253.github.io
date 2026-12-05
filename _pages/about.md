@@ -15,10 +15,21 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
+## About Me
+
 I am a **Research Fellow in Data & Systems Engineering at The University of Hong Kong**. I received my Ph.D. in Industrial Systems Engineering from the City University of Hong Kong in 2025, supervised by Prof. Han-Xiong Li (Fellow of IEEE). I was a Visiting Ph.D. researcher at KTH Royal Institute of Technology and a Visiting Research Fellow at the University of Michigan, Ann Arbor.
 
 My research focuses on **AI-driven data analytics and intelligent modeling** for complex industrial systems — particularly spatiotemporal incremental learning, multiphysics modeling, and intelligent optimization — with applications in smart manufacturing, quality prediction, and digital twins. I have published 10 selected journal papers in top venues including *IEEE TII*, *IEEE TIM*, *Advanced Engineering Informatics*, and *Knowledge-Based Systems*, and have led 5 PI grants.
 
+My Google Scholar profile: [Tianyue Wang](https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID). *(Replace `YOUR_GOOGLE_SCHOLAR_ID` in this file and in `_config.yml` with your real Scholar ID.)*
+
+# 🔥 News
+
+- *2026.10*: Started as Research Fellow in Data & Systems Engineering at The University of Hong Kong.
+- *2026.06*: Visiting Research Fellow in Industrial & Operations Engineering at the University of Michigan, Ann Arbor, USA.
+- *2026*: Awarded the DAAD Postdoc-NeT-AI Fellowship (Germany) and the HKU DPAD Postdoc Fellowship.
+- *2025*: Received Ph.D. in Industrial Systems Engineering from City University of Hong Kong; multiple papers published in *IEEE TII*, *IEEE TIM*, and *Knowledge-Based Systems*.
+- *2025.02*: Visiting Ph.D. researcher at KTH Royal Institute of Technology, Sweden.
 
 # 📝 Publications
 
@@ -81,20 +92,19 @@ My research focuses on **AI-driven data analytics and intelligent modeling** for
 
 # 📖 Educations
 
-- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong.
-- Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
-- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden.
--  Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
-- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China.
--  Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
+- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong. Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
+- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden. Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
+- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China. Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
 - *2014.09 – 2018.06*: B.Eng., Mechanical Engineering, Shandong University, China.
 
-# 💼 Working Experience
+# 💼 Experience
+
+**Working experience**
 
 - *2025.10 – 2026.10*: Research Fellow, Data & Systems Engineering, The University of Hong Kong, Hong Kong.
 - *2026.06 – 2026.09*: Visiting Research Fellow, Industrial & Operations Engineering, University of Michigan, Ann Arbor, USA.
 
-# 💻 Industrial Experience
+**Industrial experience**
 
 - *2018.09 – 2019.06*: Part-time Research Engineer, China Wanxiang Research Institute. Mentor: Dr. Bingtao Hu.
 - *2019.09 – 2020.09*: Part-time Research Engineer, Huaguang Adv. Weld. Mater. Co., Ltd. Mentor: Dr. Yong Wang.
