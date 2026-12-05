@@ -5,7 +5,7 @@
 
 # Site Settings
 title: "Tianyue Wang"
-description: 
+description: "Academic homepage of Tianyue (Jerry) Wang — Research Fellow at The University of Hong Kong. Research interests: AI-driven modeling, multiphysics modeling, intelligent optimization, smart manufacturing."
 repository: "twang253/twang253.github.io"
 google_scholar_stats_use_cdn: true
 
@@ -20,10 +20,10 @@ baidu_site_verification:
 # Site Author
 author:
   name: "Tianyue Wang"
-  avatar:  "Tianyue.jpg"
+  avatar: "images/avatar.jpg"  # upload your photo to images/avatar.jpg in the repo
   bio: "Research Fellow, The University of Hong Kong"
   location: "Hong Kong, China"
-  employer: 
+  employer: "The University of Hong Kong"
   pubmed:
   googlescholar: "https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
   email: "twang253-c@my.cityu.edu.hk"
