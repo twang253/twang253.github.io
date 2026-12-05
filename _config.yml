@@ -5,7 +5,7 @@
 
 # Site Settings
 title: "Tianyue Wang"
-description: "Academic homepage of Tianyue (Jerry) Wang — Research Fellow at The University of Hong Kong."
+description: 
 repository: "twang253/twang253.github.io"
 google_scholar_stats_use_cdn: true
 
@@ -20,7 +20,7 @@ baidu_site_verification:
 # Site Author
 author:
   name: "Tianyue Wang"
-  avatar:  # no photo in this version
+  avatar:  "Tianyue.jpg"
   bio: "Research Fellow, The University of Hong Kong"
   location: "Hong Kong, China"
   employer: "The University of Hong Kong"
