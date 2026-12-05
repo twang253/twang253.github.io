@@ -21,15 +21,6 @@ I am a **Research Fellow in Data & Systems Engineering at The University of Hong
 
 My research focuses on **AI-driven data analytics and intelligent modeling** for complex industrial systems — particularly spatiotemporal incremental learning, multiphysics modeling, and intelligent optimization — with applications in smart manufacturing, quality prediction, and digital twins. I have published 10 selected journal papers in top venues including *IEEE TII*, *IEEE TIM*, *Advanced Engineering Informatics*, and *Knowledge-Based Systems*, and have led 5 PI grants.
 
-My Google Scholar profile: [Tianyue Wang](https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID). *(Replace `YOUR_GOOGLE_SCHOLAR_ID` in this file and in `_config.yml` with your real Scholar ID.)*
-
-# 🔥 News
-
-- *2026.10*: Started as Research Fellow in Data & Systems Engineering at The University of Hong Kong.
-- *2026.06*: Visiting Research Fellow in Industrial & Operations Engineering at the University of Michigan, Ann Arbor, USA.
-- *2026*: Awarded the DAAD Postdoc-NeT-AI Fellowship (Germany) and the HKU DPAD Postdoc Fellowship.
-- *2025*: Received Ph.D. in Industrial Systems Engineering from City University of Hong Kong; multiple papers published in *IEEE TII*, *IEEE TIM*, and *Knowledge-Based Systems*.
-- *2025.02*: Visiting Ph.D. researcher at KTH Royal Institute of Technology, Sweden.
 
 # 📝 Publications
 
@@ -66,12 +57,12 @@ My Google Scholar profile: [Tianyue Wang](https://scholar.google.com/citations?u
 
 **As Co-Investigator (Co-I)**
 
-6. Dual-scale Spatiotemporal Learning based Multiscale Detection for Battery Management System under Edge Sensor Network. HK$1,081,316 · CityU 11206623 · 2023–2026 · RGC General Research Fund.
-7. Parallel Models based Spatial Abnormal Detection for Distributed Parameter Process. HK$1,000,000 · 9042909 · 2019–2022 · RGC General Project.
-8. Intelligent Production Line Edge Data Integration Technology and System. RMB 30 million · 2019YFB1705004 · 2019–2022 · Ministry of Science and Technology Key R&D Program of China.
-9. Mechanical product innovation design theory, methods and applications supported by design cognition. RMB 600,000 · 5207051532 · 2020–2023 · National Natural Science Foundation of China.
-10. On-board Battery Diagnostics & Prognosis Leveraging Electrochemical Impedance Spectroscopy (EIS). 2025–2028 · State of Michigan & General Motors Electric Vehicle Center, USA.
-11. Integrative Study on Needleless (Wire) Electrospinning for Massive Production. HK$4,529,860 · CityU R1040-25F · 2026–2029 · RGC Research Impact Fund.
+1. Dual-scale Spatiotemporal Learning based Multiscale Detection for Battery Management System under Edge Sensor Network. HK$1,081,316 · CityU 11206623 · 2023–2026 · RGC General Research Fund.
+2. Parallel Models based Spatial Abnormal Detection for Distributed Parameter Process. HK$1,000,000 · 9042909 · 2019–2022 · RGC General Project.
+3. Intelligent Production Line Edge Data Integration Technology and System. RMB 30 million · 2019YFB1705004 · 2019–2022 · Ministry of Science and Technology Key R&D Program of China.
+4. Mechanical product innovation design theory, methods and applications supported by design cognition. RMB 600,000 · 5207051532 · 2020–2023 · National Natural Science Foundation of China.
+5. On-board Battery Diagnostics & Prognosis Leveraging Electrochemical Impedance Spectroscopy (EIS). 2025–2028 · State of Michigan & General Motors Electric Vehicle Center, USA.
+6. Integrative Study on Needleless (Wire) Electrospinning for Massive Production. HK$4,529,860 · CityU R1040-25F · 2026–2029 · RGC Research Impact Fund.
 
 # 🎖 Honors and Awards
 
@@ -92,9 +83,12 @@ My Google Scholar profile: [Tianyue Wang](https://scholar.google.com/citations?u
 
 # 📖 Educations
 
-- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong. Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
-- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden. Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
-- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China. Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
+- *2021.10 – 2025.10*: Ph.D., Industrial Systems Engineering, City University of Hong Kong.
+  Supervisor: Prof. Han-Xiong Li (Fellow of IEEE).
+- *2025.02 – 2025.05*: Visiting Ph.D., Production Engineering, KTH Royal Institute of Technology, Sweden.
+  Supervisors: Prof. Lihui Wang and Prof. Xi (Vincent) Wang (Fellow of CAE, AET, CIRP, SME, ASME).
+- *2018.09 – 2021.09*: M.Sc., Computer-Aided Design, Zhejiang University, China.
+   Supervisors: Prof. Jianrong Tan (Academician) and Prof. Yixiong Feng (Changjiang Scholar).
 - *2014.09 – 2018.06*: B.Eng., Mechanical Engineering, Shandong University, China.
 
 # 💼 Experience
@@ -142,10 +136,11 @@ IEEE Transactions on Pattern Analysis and Machine Intelligence · IEEE Transacti
 - Mr. Ou Yuchen — KLFocal: A Noise-Adaptive Focal Loss combined KL divergence and Transformer-Based Method for Manufacturing Defect Detection (2025 cohort, HKU)
 - Mr. Wang Xiujiang — Intelligent Transformation and Facility Layout Optimization of an Automotive Parts Distribution Center (2025 cohort, HKU)
 - Mr. Lu Jingyi — Reinforcement Learning-Based Optimal Sensor Placement and Dynamic Reconfiguration (2025 cohort, HKU)
-- Mr. Zhang Shengkun — Quality Prediction and Traceability of Industrial Manufacturing Products Based on Machine Learning (2025 cohort, HKU)
+- Mr. Zhang Shengkun — Quality Prediction and Traceability of Industrial Manufacturing Products Based on Machine Learning (2025 cohort, HKU) (Obtain Best Master Thesis Award)
 
 # 💬 Invited Talks
 
+- *2026*: "Physics-assisted Artificial Intelligence (AI) for smart manufacturing modeling and decision-making." International Young Scholars Forum, The Hong Kong University of Science and Technology, Guangzhou, China.
 - *2025*: "Data science-based intelligent modeling for smart manufacturing." International Young Scholars Forum, Xiamen University, Xiamen, China.
 - *2025*: "Artificial intelligence-based modeling and optimization for smart manufacturing." International Young Scholars Forum, Southeast University, Nanjing, China.
 - *2025*: "Dual-scale incremental learning-based dynamic spatiotemporal modeling method for complex equipment." 10th International Young Scholars Forum, Dalian University of Technology, Dalian, China.
