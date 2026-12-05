@@ -19,15 +19,6 @@ I am a **Research Fellow in Data & Systems Engineering at The University of Hong
 
 My research focuses on **AI-driven data analytics and intelligent modeling** for complex industrial systems — particularly spatiotemporal incremental learning, multiphysics modeling, and intelligent optimization — with applications in smart manufacturing, quality prediction, and digital twins. I have published 10 selected journal papers in top venues including *IEEE TII*, *IEEE TIM*, *Advanced Engineering Informatics*, and *Knowledge-Based Systems*, and have led 5 PI grants.
 
-My Google Scholar profile: [Tianyue Wang](https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID). *(Replace `YOUR_GOOGLE_SCHOLAR_ID` in this file and in `_config.yml` with your real Scholar ID.)*
-
-# 🔥 News
-
-- *2026.10*: Started as Research Fellow in Data & Systems Engineering at The University of Hong Kong.
-- *2026.06*: Visiting Research Fellow in Industrial & Operations Engineering at the University of Michigan, Ann Arbor, USA.
-- *2026*: Awarded the DAAD Postdoc-NeT-AI Fellowship (Germany) and the HKU DPAD Postdoc Fellowship.
-- *2025*: Received Ph.D. in Industrial Systems Engineering from City University of Hong Kong; multiple papers published in *IEEE TII*, *IEEE TIM*, and *Knowledge-Based Systems*.
-- *2025.02*: Visiting Ph.D. researcher at KTH Royal Institute of Technology, Sweden.
 
 # 📝 Publications
 
